@@ -12,5 +12,6 @@ Examples of how to use the project.
 
 ### Authors
 
-- Your Names
-# renan-olovics-humber.github.io
+# renan-olovics-humber
+# IC-humber
+# n10008228
