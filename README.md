@@ -14,4 +14,3 @@ Examples of how to use the project.
 
 - Your Names
 # renan-olovics-humber.github.io
-# renan-olovics-humber.github.io
